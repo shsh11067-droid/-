@@ -1,0 +1,1 @@
+pinty:(hello word)
